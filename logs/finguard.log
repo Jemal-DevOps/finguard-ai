@@ -1,0 +1,50 @@
+2026-06-17 11:26:08 - src.ai.model - INFO - Analyzing text of length: 72
+2026-06-17 11:26:08 - src.ai.model - INFO - Loading AI model: facebook/bart-large-mnli
+2026-06-17 11:26:12 - src.ai.model - INFO - Model loaded successfully
+2026-06-17 11:26:15 - src.ai.model - INFO - Analysis complete: black market forex trading (98.42%)
+2026-06-17 11:26:15 - src.ai.model - INFO - Analyzing text of length: 77
+2026-06-17 11:26:17 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (70.34%)
+2026-06-17 11:26:17 - src.ai.model - INFO - Analyzing text of length: 56
+2026-06-17 11:26:18 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (36.37%)
+2026-06-17 11:33:50 - src.ai.model - INFO - Analyzing text of length: 72
+2026-06-17 11:33:50 - src.ai.model - INFO - Loading AI model: facebook/bart-large-mnli
+2026-06-17 11:33:54 - src.ai.model - INFO - Model loaded successfully
+2026-06-17 11:33:55 - src.ai.model - INFO - Analysis complete: black market forex trading (98.42%)
+2026-06-17 11:33:55 - src.ai.model - INFO - Analyzing text of length: 77
+2026-06-17 11:33:57 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (70.34%)
+2026-06-17 11:33:57 - src.ai.model - INFO - Analyzing text of length: 56
+2026-06-17 11:33:59 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (36.37%)
+2026-06-17 11:40:26 - __main__ - INFO - Starting threat analysis
+2026-06-17 11:40:26 - src.ai.model - INFO - Analyzing text of length: 158
+2026-06-17 11:40:26 - src.ai.model - INFO - Loading AI model: facebook/bart-large-mnli
+2026-06-17 11:40:30 - src.ai.model - INFO - Model loaded successfully
+2026-06-17 11:40:32 - src.ai.model - INFO - Analysis complete: telebirr scam (36.46%)
+2026-06-17 11:40:32 - __main__ - INFO - Analysis complete: telebirr scam (36.46%)
+2026-06-17 11:43:00 - __main__ - INFO - Starting threat analysis
+2026-06-17 11:43:00 - src.ai.model - INFO - Analyzing text of length: 143
+2026-06-17 11:43:02 - src.ai.model - INFO - Analysis complete: black market forex trading (97.41%)
+2026-06-17 11:43:02 - __main__ - INFO - Analysis complete: black market forex trading (97.41%)
+2026-06-17 11:44:02 - __main__ - INFO - Starting threat analysis
+2026-06-17 11:44:02 - src.ai.model - INFO - Analyzing text of length: 129
+2026-06-17 11:44:03 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (79.23%)
+2026-06-17 11:44:03 - __main__ - INFO - Analysis complete: legitimate financial transaction (79.23%)
+2026-06-17 11:46:31 - __main__ - INFO - Starting threat analysis
+2026-06-17 11:46:31 - src.ai.model - INFO - Analyzing text of length: 143
+2026-06-17 11:46:32 - src.ai.model - INFO - Analysis complete: black market forex trading (97.41%)
+2026-06-17 11:46:32 - __main__ - INFO - Analysis complete: black market forex trading (97.41%)
+2026-06-17 11:54:49 - src.ai.model - INFO - Analyzing text of length: 72
+2026-06-17 11:54:49 - src.ai.model - INFO - Loading AI model: facebook/bart-large-mnli
+2026-06-17 11:54:53 - src.ai.model - INFO - Model loaded successfully
+2026-06-17 11:54:54 - src.ai.model - INFO - Analysis complete: black market forex trading (98.42%)
+2026-06-17 11:54:54 - src.ai.model - INFO - Analyzing text of length: 77
+2026-06-17 11:54:56 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (70.34%)
+2026-06-17 11:54:56 - src.ai.model - INFO - Analyzing text of length: 56
+2026-06-17 11:54:57 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (36.37%)
+2026-06-17 12:02:26 - src.ai.model - INFO - Analyzing text of length: 72
+2026-06-17 12:02:26 - src.ai.model - INFO - Loading AI model: facebook/bart-large-mnli
+2026-06-17 12:02:29 - src.ai.model - INFO - Model loaded successfully
+2026-06-17 12:02:31 - src.ai.model - INFO - Analysis complete: black market forex trading (98.42%)
+2026-06-17 12:02:31 - src.ai.model - INFO - Analyzing text of length: 77
+2026-06-17 12:02:33 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (70.34%)
+2026-06-17 12:02:33 - src.ai.model - INFO - Analyzing text of length: 56
+2026-06-17 12:02:34 - src.ai.model - INFO - Analysis complete: legitimate financial transaction (36.37%)
